@@ -3,17 +3,25 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "dev": "tsx server.ts",
+    "build": "NODE_ENV=production next build",
+    "start": "NODE_ENV=production tsx server.ts",
+    "lint": "tsc --noEmit"
   },
   "dependencies": {
+    "@google/genai": "^3.9.0",
     "@monaco-editor/react": "^4.6.0",
+    "@types/express": "^5.0.6",
+    "@types/uuid": "^10.0.0",
+    "@types/ws": "^8.18.2",
+    "express": "^5.3.0",
     "lucide-react": "^0.475.0",
     "next": "14.2.24",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "tsx": "^4.23.15",
+    "uuid": "^14.0.3",
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@types/node": "^20",

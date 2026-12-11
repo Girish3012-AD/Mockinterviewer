@@ -1,0 +1,112 @@
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+}
+
+.btnPrimary {
+  padding: 0.6rem 1.2rem;
+  background: var(--color-accent);
+  color: hsl(220, 20%, 8%);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  border-radius: var(--radius-md);
+}
+
+.btnPrimary:hover {
+  background: hsl(175, 75%, 52%);
+  color: hsl(220, 20%, 8%);
+}
+
+.loading,
+.empty {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  color: var(--color-text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.15rem;
+}
+
+.card {
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  color: inherit;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--color-accent-dim);
+  transform: translateY(-2px);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.date {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.status {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: capitalize;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-pill);
+}
+
+.statusComplete {
+  background: hsla(142, 65%, 42%, 0.16);
+  color: hsl(142, 70%, 62%);
+}
+
+.statusPending {
+  background: hsla(40, 85%, 52%, 0.16);
+  color: hsl(40, 85%, 66%);
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.score {
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.scoreLabel {
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+}
